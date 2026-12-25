@@ -11,5 +11,11 @@
         "checking_pockets": "Inventar auf korallen zum verkaufen überprüfen...",
         "sell_coral": "Korallen verkaufen",
         "sell_coral_dt": "[E] - Korallen verkaufen"
+    },
+    "logs": {
+        "tried_sell": "Spieler wollte Korallen verkaufen, hatte aber keine",
+        "sell_coral": "Spieler hat Korallen für %s Bargeld verkauft",
+        "collect_coral": "Spieler hat Koralle bei Index %s eingesammelt",
+        "new_location": "Neues Korallengebiet auf Index %s gesetzt"
     }
 }

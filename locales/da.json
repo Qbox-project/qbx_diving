@@ -11,5 +11,11 @@
         "checking_pockets": "Du tjkker dine lommer for koraller du kan sælge...",
         "sell_coral": "Sælg koraller",
         "sell_coral_dt": "[E] - Sælg koraller"
+    },
+    "logs": {
+        "tried_sell": "Spiller forsøgte at sælge koraller, men havde ingen",
+        "sell_coral": "Spiller solgte koraller for %s i kontanter",
+        "collect_coral": "Spiller tog koral ved indeks %s",
+        "new_location": "Nyt koralområde sat til indeks %s"
     }
 }

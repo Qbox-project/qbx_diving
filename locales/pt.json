@@ -11,5 +11,11 @@
         "checking_pockets": "A verificar o inventário por coral para vender...",
         "sell_coral": "Vender coral",
         "sell_coral_dt": "[E] - Vender coral"
+    },
+    "logs": {
+        "tried_sell": "O jogador tentou vender coral, mas não tinha nenhum",
+        "sell_coral": "O jogador vendeu coral por %s em dinheiro",
+        "collect_coral": "O jogador recolheu o coral no índice %s",
+        "new_location": "Nova localização de coral definida para o índice %s"
     }
 }

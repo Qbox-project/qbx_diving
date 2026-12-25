@@ -11,5 +11,11 @@
         "checking_pockets": "Sprawdzanie ekwipunku pod kątem koralowców do sprzedania...",
         "sell_coral": "Sprzedaj koralowce",
         "sell_coral_dt": "[E] - Sprzedaj koralowce"
+    },
+    "logs": {
+        "tried_sell": "Gracz próbował sprzedać koralowce, ale żadnych nie miał",
+        "sell_coral": "Gracz sprzedał koralowce za %s w gotówce",
+        "collect_coral": "Gracz zebrał koralowiec o indeksie %s",
+        "new_location": "Nowa lokalizacja koralowców ustawiona na indeks %s"
     }
 }

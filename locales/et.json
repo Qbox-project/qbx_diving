@@ -11,5 +11,11 @@
         "checking_pockets": "Taskute kontrollimine koralli müümiseks...",
         "sell_coral": "Müü koralle",
         "sell_coral_dt": "[E] - Müü koralle"
+    },
+    "logs": {
+        "tried_sell": "Mängija üritas koralle müüa, aga tal polnud neid",
+        "sell_coral": "Mängija sai korallide müügist %s sularaha",
+        "collect_coral": "Mängija kogus koralli, indeks %s",
+        "new_location": "Uus korallide asukoht määratud, indeks %s"
     }
 }

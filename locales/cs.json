@@ -11,5 +11,11 @@
         "checking_pockets": "Kontrola inventáře pro prodej korálu...",
         "sell_coral": "Prodej korálu",
         "sell_coral_dt": "[E] - Prodat korál"
+    },
+    "logs": {
+        "tried_sell": "Hráč se pokusil prodat korál, ale žádný neměl",
+        "sell_coral": "Hráč prodal korál za %s v hotovosti",
+        "collect_coral": "Hráč sebral korál s indexem %s",
+        "new_location": "Nové místo s korálem nastaveno na index %s"
     }
 }

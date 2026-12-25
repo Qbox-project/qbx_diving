@@ -1,7 +1,7 @@
 {
     "error": {
         "canceled": "Annullato",
-        "no_coral": "You don't have any coral to sell..."
+        "no_coral": "Non hai coralli da vendere..."
     },
     "info": {
         "collecting_coral": "Raccogliendo coralli",
@@ -11,5 +11,11 @@
         "checking_pockets": "Controllando i coralli...",
         "sell_coral": "Vendi coralli",
         "sell_coral_dt": "[E] - Vendi coralli"
+    },
+    "logs": {
+        "tried_sell": "Il giocatore ha provato a vendere coralli senza averne",
+        "sell_coral": "Il giocatore ha venduto coralli per %s in contanti",
+        "collect_coral": "Il giocatore ha raccolto il corallo all'indice %s",
+        "new_location": "Nuova posizione dei coralli impostata all'indice %s"
     }
 }
