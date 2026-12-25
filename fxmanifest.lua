@@ -3,7 +3,7 @@ game 'gta5'
 
 description 'qbx_diving'
 repository 'https://github.com/Qbox-project/qbx_diving'
-version '1.1.1'
+version '1.2.0'
 
 ox_lib 'locale'
 
