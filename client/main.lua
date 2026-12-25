@@ -88,6 +88,9 @@ local function createCoralZone(coralIndex, coral)
                 {
                     label = locale('info.collect_coral'),
                     icon = 'fa-solid fa-water',
+                    canInteract = function()
+                        return #(GetEntityCoords(cache.ped) - coral.coords) < 4.0
+                    end,
                     onSelect = function()
                         takeCoral(coralIndex)
                     end
@@ -163,6 +166,7 @@ local function createSeller()
                 {
                     label = locale('info.sell_coral'),
                     icon = 'fa-solid fa-dollar-sign',
+                    distance = 3.0,
                     onSelect = sellCoral,
                 }
             })
