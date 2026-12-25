@@ -11,5 +11,11 @@
         "checking_pockets": "Verific inventarul pentru coral de vândut...",
         "sell_coral": "Vinde coral",
         "sell_coral_dt": "[E] - Vinde coral"
+    },
+    "logs": {
+        "tried_sell": "Jucătorul a încercat să vândă coral, dar nu avea",
+        "sell_coral": "Jucătorul a vândut coral pentru %s cash",
+        "collect_coral": "Jucătorul a colectat coralul de la indexul %s",
+        "new_location": "Noua locație de coral a fost setată la indexul %s"
     }
 }

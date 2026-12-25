@@ -11,5 +11,11 @@
         "checking_pockets": "Vend des coraux...",
         "sell_coral": "Vendre des coraux",
         "sell_coral_dt": "[E] - Vendre des coraux"
+    },
+    "logs": {
+        "tried_sell": "Le joueur a essayé de vendre du corail sans en avoir",
+        "sell_coral": "Le joueur a vendu du corail pour %s en espèces",
+        "collect_coral": "Le joueur a récupéré le corail à l'index %s",
+        "new_location": "Nouvel emplacement de corail défini sur l'index %s"
     }
 }

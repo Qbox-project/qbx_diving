@@ -11,5 +11,11 @@
         "checking_pockets": "Athuga vasa til að selja kóral...",
         "sell_coral": "Selja kóral",
         "sell_coral_dt": "[E] - Selja kóral"
+    },
+    "logs": {
+        "tried_sell": "Leikmaður reyndi að selja kóral en átti engan",
+        "sell_coral": "Leikmaður seldi kóral fyrir %s í reiðufé",
+        "collect_coral": "Leikmaður tók kóral við vísi %s",
+        "new_location": "Nýtt kóralsvæði stillt á vísi %s"
     }
 }
